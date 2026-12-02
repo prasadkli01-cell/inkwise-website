@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f2e9">
+<title>Inkwise Car Colouring Books — Buy on Amazon</title>
+<meta name="description" content="Detailed car colouring books by Inkwise. Choose Small or Large Edition and get yours on Amazon.">
+<meta property="og:title" content="Inkwise Car Colouring Books">
+<meta property="og:description" content="Detailed car colouring books for car lovers. Small & Large editions on Amazon.">
+<meta property="og:image" content="cover.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@1,700;1,800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#f6f2e9;--paper:#fff;--surface:#fbf9f4;
+  --ink:#171819;--muted:#69665f;--line:#e4ded2;
+  --orange:#c94a12;--orange-dark:#a83a0c;--teal:#327568;--sand:#b9a27a;
+  --heading:'Barlow Condensed',Impact,sans-serif;
+  --body:'Barlow',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.55}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+img{display:block;max-width:100%}
+a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+.wrap{width:min(1000px,calc(100% - 32px));margin-inline:auto}
+header{padding:14px 0;border-bottom:1px solid var(--line)}
+.logo-wrap{display:inline-flex;width:116px;height:40px;padding:5px 9px;align-items:center;justify-content:center;background:#080808;border-radius:6px}
+.logo-wrap img{width:100%;height:100%;object-fit:contain}
+
+.stripe{height:7px;background:linear-gradient(90deg,var(--orange) 0 34%,var(--teal) 34% 68%,var(--sand) 68% 100%)}
+
+main{padding:26px 0 40px}
+.switch{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.pill{min-height:38px;padding:8px 16px;border-radius:24px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:12px;font-weight:600;cursor:pointer}
+.pill.active{background:var(--orange);border-color:var(--orange);color:#fff}
+
+.product{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.cover-box{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;aspect-ratio:8.25/6}
+.cover-box.portrait{aspect-ratio:8.5/11}
+.cover-box img{width:100%;height:100%;object-fit:contain}
+
+.kicker{color:var(--orange);text-transform:uppercase;letter-spacing:1.6px;font-size:11px;font-weight:700}
+h1{font-family:var(--heading);font-style:italic;font-weight:800;text-transform:uppercase;line-height:.98;font-size:clamp(40px,7vw,64px);margin:8px 0 4px}
+.vol{color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-size:12px}
+.desc{color:var(--muted);font-size:15px;margin:14px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.tag{background:var(--paper);border:1px solid var(--line);color:var(--muted);border-radius:4px;padding:5px 9px;font-size:11px}
+
+.label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
+.editions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.edition{text-align:left;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);cursor:pointer}
+.edition.active{border:2px solid var(--orange);padding:11px;background:color-mix(in srgb,var(--orange) 7%,var(--paper))}
+.edition strong{display:block;font-size:14px}
+.edition small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+
+.buy{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;padding:12px;border-radius:8px;background:var(--orange);color:#fff;font-size:15px;font-weight:700;text-align:center}
+.buy:hover{background:var(--orange-dark)}
+.note{color:var(--muted);font-size:12px;margin:10px 0 0;text-align:center}
+
+.more{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);text-align:center}
+.more a{font-size:13px;font-weight:700;border-bottom:1px solid var(--orange);padding-bottom:3px}
+
+footer{padding:18px 0 28px;color:var(--muted);font-size:11px;border-top:1px solid var(--line)}
+footer p{margin:0 0 6px}
+
+@media(max-width:720px){
+  .product{grid-template-columns:1fr;gap:20px}
+  main{padding-top:18px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo-wrap" href="index.html" aria-label="Inkwise home"><img src="logo.png" alt="Inkwise"></a>
+  </div>
+</header>
+<div class="stripe"></div>
+
+<main>
+  <div class="wrap">
+    <div class="switch" id="bookSwitch" role="group" aria-label="Choose book">
+      <button class="pill" type="button" data-book="1">Car Colouring Book · Vol 1</button>
+      <button class="pill" type="button" data-book="2">Vintage Car Colouring Book · Vol 2</button>
+    </div>
+
+    <div class="product">
+      <div class="cover-box" id="coverBox">
+        <img id="coverImg" src="volume-1-small.jpg" alt="Inkwise book cover">
+      </div>
+
+      <div>
+        <div class="kicker">Colouring Books / Vehicles</div>
+        <h1 id="title">Car Colouring Book</h1>
+        <div class="vol" id="vol">Volume 1</div>
+        <p class="desc" id="desc"></p>
+        <div class="tags" id="tags"></div>
+
+        <div class="label">Choose your edition</div>
+        <div class="editions" id="editions" role="group" aria-label="Choose edition"></div>
+
+        <a class="buy" id="buyBtn" href="#" target="_blank" rel="noopener noreferrer">Buy on Amazon ↗</a>
+        <p class="note">Opens Amazon.com in a new tab.</p>
+
+        <div class="more">
+          <a href="index.html">Explore the full Inkwise collection →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Inkwise. All rights reserved.</p>
+    <p>Car names, where shown, are used for identification only. Inkwise is not affiliated with any car manufacturer. Books are sold by Amazon.</p>
+  </div>
+</footer>
+
+<script>
+const BOOKS={
+  "1":{
+    title:"Car Colouring Book",
+    volume:"Volume 1",
+    description:"Modified, sports and classic cars in bold colouring-page designs.",
+    tags:["30 car designs","Single-sided pages","Ages 8+"],
+    editions:{
+      small:{name:"Small Edition",size:"8.25 × 6 inch · Landscape",cover:"volume-1-small.jpg",url:"https://www.amazon.com/dp/B0HRP47QFD",portrait:false},
+      large:{name:"Large Edition",size:"8.5 × 11 inch · Portrait",cover:"volume-1-large.jpg",url:"https://www.amazon.com/dp/B0HSJWVCWR",portrait:true}
+    }
+  },
+  "2":{
+    title:"Vintage Car Colouring Book",
+    volume:"Volume 2",
+    description:"A vintage-inspired collection celebrating timeless classic cars.",
+    tags:["45 original designs","Classic cars","Vehicles"],
+    editions:{
+      small:{name:"Small Edition",size:"8.25 × 6 inch · Landscape",cover:"volume-2-small.jpg",url:"https://www.amazon.com/dp/B0HSYHBGGN",portrait:false},
+      large:{name:"Large Edition",size:"8.5 × 11 inch · Portrait",cover:"volume-2-large.jpg",url:"https://a.co/d/0atm2cjS",portrait:true}
+    }
+  }
+};
+
+const params=new URLSearchParams(location.search);
+let book=params.get("b")==="2"?"2":"1";
+let edition=params.get("e")==="large"?"large":"small";
+
+const $=id=>document.getElementById(id);
+
+function esc(v){
+  return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+}
+
+function render(){
+  const b=BOOKS[book];
+  const e=b.editions[edition];
+
+  document.querySelectorAll("#bookSwitch .pill").forEach(p=>{
+    p.classList.toggle("active",p.dataset.book===book);
+  });
+
+  $("title").textContent=b.title;
+  $("vol").textContent=b.volume;
+  $("desc").textContent=b.description;
+  $("tags").innerHTML=b.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("");
+
+  $("coverBox").classList.toggle("portrait",e.portrait);
+  $("coverImg").src=e.cover;
+  $("coverImg").alt=`${b.title} ${e.name} cover`;
+
+  $("editions").innerHTML=Object.keys(b.editions).map(key=>{
+    const ed=b.editions[key];
+    return `<button type="button" class="edition ${key===edition?"active":""}" data-edition="${key}" aria-pressed="${key===edition}">
+      <strong>${esc(ed.name)}</strong><small>${esc(ed.size)}</small>
+    </button>`;
+  }).join("");
+
+  const buy=$("buyBtn");
+  buy.href=e.url;
+  buy.textContent=`Buy ${e.name} on Amazon ↗`;
+
+  document.title=`${b.title} — Buy on Amazon | Inkwise`;
+}
+
+document.getElementById("bookSwitch").addEventListener("click",ev=>{
+  const btn=ev.target.closest(".pill");
+  if(!btn)return;
+  book=btn.dataset.book;
+  render();
+});
+
+$("editions").addEventListener("click",ev=>{
+  const btn=ev.target.closest(".edition");
+  if(!btn)return;
+  edition=btn.dataset.edition;
+  render();
+});
+
+render();
+</script>
+</body>
+</html>
